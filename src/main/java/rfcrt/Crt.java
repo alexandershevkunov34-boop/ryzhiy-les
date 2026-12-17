@@ -25,12 +25,15 @@ public final class Crt {
             float px = max(1.5, size.y / 540.0);
             vec2 p = (floor(uv * size / px) + 0.5) * px / size;
             vec2 o = px * 0.8 / size;
-            vec3 c = texture(screen, p).rgb * 0.4
-                   + (texture(screen, p + vec2(o.x, 0)).rgb + texture(screen, p - vec2(o.x, 0)).rgb) * 0.2
-                   + (texture(screen, p + vec2(0, o.y)).rgb + texture(screen, p - vec2(0, o.y)).rgb) * 0.1;
-            if (mod(floor(uv.y * size.y / px), 2.0) > 0.5) c *= 0.88;
+            vec3 mid = texture(screen, p).rgb;
+            vec3 around = (texture(screen, p + vec2(o.x, 0)).rgb + texture(screen, p - vec2(o.x, 0)).rgb
+                         + texture(screen, p + vec2(0, o.y)).rgb + texture(screen, p - vec2(0, o.y)).rgb) * 0.25;
+            vec3 c = clamp(mid + (mid - around) * 0.3, 0.0, 1.0);
+            c = pow(c, vec3(0.82)) * 1.06;
+            c = mix(c, vec3(0.70, 0.76, 0.86), 0.04);
+            if (mod(floor(uv.y * size.y / px), 2.0) > 0.5) c *= 0.93;
             vec2 v = uv - 0.5;
-            c *= 1.0 - dot(v, v) * 0.45;
+            c *= 1.0 - dot(v, v) * 0.2;
             color = vec4(c, 1.0);
         }""";
 
