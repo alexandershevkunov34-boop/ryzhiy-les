@@ -5,7 +5,6 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import rfcrt.Glitch;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.Gui;
 
@@ -20,11 +19,7 @@ public class GuiMixin {
     }
 
     @Inject(method = "renderItemHotbar", at = @At("RETURN"))
-    private void rfcrt$glitch(GuiGraphics g, DeltaTracker delta, CallbackInfo ci) {
-        g.pose().pushPose();
-        g.pose().translate(0, 0, 250);
-        Glitch.draw(g, g.guiWidth() / 2 - 91, g.guiHeight() - 22, 182, 22, 18);
-        g.pose().popPose();
+    private void rfcrt$restore(GuiGraphics g, DeltaTracker delta, CallbackInfo ci) {
         g.pose().popPose();
     }
 }

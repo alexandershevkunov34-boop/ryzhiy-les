@@ -1,0 +1,1 @@
+{"variants": {"axis=y": {"model": "rf:block/log"}, "axis=z": {"model": "rf:block/log_h", "x": 90}, "axis=x": {"model": "rf:block/log_h", "x": 90, "y": 90}}}
