@@ -13,9 +13,7 @@ public class SpriteMixin {
     private ResourceLocation rfcrt$swap(ResourceLocation sprite) {
         return switch (sprite.toString()) {
             case "minecraft:hud/hotbar", "minecraft:hud/hotbar_selection", "minecraft:widget/button",
-                 "minecraft:widget/button_highlighted", "minecraft:widget/button_disabled",
-                 "minecraft:hud/heart/full", "minecraft:hud/heart/half", "minecraft:hud/heart/container",
-                 "minecraft:hud/food_full", "minecraft:hud/food_half", "minecraft:hud/food_empty" ->
+                 "minecraft:widget/button_highlighted", "minecraft:widget/button_disabled" ->
                     ResourceLocation.fromNamespaceAndPath("rf", sprite.getPath());
             default -> sprite;
         };

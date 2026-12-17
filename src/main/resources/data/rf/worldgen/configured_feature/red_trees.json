@@ -4,7 +4,7 @@
   "trunk_provider": {
    "type": "minecraft:simple_state_provider",
    "state": {
-    "Name": "minecraft:mangrove_log",
+    "Name": "rf:dark_log",
     "Properties": {
      "axis": "y"
     }
@@ -19,7 +19,7 @@
   "foliage_provider": {
    "type": "minecraft:simple_state_provider",
    "state": {
-    "Name": "minecraft:azalea_leaves",
+    "Name": "rf:red_leaves",
     "Properties": {
      "distance": "7",
      "persistent": "false",

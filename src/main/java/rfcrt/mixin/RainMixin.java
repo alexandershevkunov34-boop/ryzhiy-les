@@ -6,7 +6,6 @@ import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.world.level.biome.Biome;
-import net.minecraft.world.level.biome.Biomes;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
@@ -25,7 +24,7 @@ public class RainMixin {
         if (mc.level == null) return;
         BlockPos pos = mc.gameRenderer.getMainCamera().getBlockPosition();
         Holder<Biome> biome = mc.level.getBiome(pos);
-        boolean red = biome.is(Biomes.OLD_GROWTH_BIRCH_FOREST);
+        boolean red = biome.is(rfcrt.RedForest.BIOME);
         // fade between the two colours instead of switching at the border
         long now = System.nanoTime();
         float step = Math.min((now - rfcrt$last) / 3.0e9f, 1f);

@@ -1,5 +1,5 @@
 plugins { id 'fabric-loom' version '1.7.4' }
-version = '1.0.0'
+version = '2.0.0'
 base { archivesName = 'ryzhiy-les' }
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.1'
@@ -7,3 +7,10 @@ dependencies {
     modImplementation 'net.fabricmc:fabric-loader:0.16.5'
 }
 java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+
+// Leftovers from the disguised version that may still sit in the repository.
+processResources {
+    exclude 'data/minecraft/worldgen/**', 'assets/minecraft/blockstates/**', 'assets/minecraft/models/**',
+            'assets/minecraft/textures/block/**', 'data/rf/worldgen/**/ground*.json',
+            'data/rf/worldgen/placed_feature/red_trees.json', 'data/rf/worldgen/placed_feature/yellow_trees.json'
+}
