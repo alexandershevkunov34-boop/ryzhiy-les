@@ -1,0 +1,9 @@
+plugins { id 'fabric-loom' version '1.7.4' }
+version = '1.0.0'
+base { archivesName = 'ryzhiy-les' }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.16.5'
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }

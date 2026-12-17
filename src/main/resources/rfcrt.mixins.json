@@ -1,0 +1,1 @@
+{"required":true,"package":"rfcrt.mixin","compatibilityLevel":"JAVA_21","client":["FlipMixin","WindowMixin","MouseMixin"],"injectors":{"defaultRequire":1}}

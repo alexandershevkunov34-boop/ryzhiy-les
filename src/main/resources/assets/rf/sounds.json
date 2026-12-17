@@ -1,0 +1,77 @@
+{
+ "enter": {
+  "sounds": [
+   "rf:musicbox"
+  ]
+ },
+ "monster": {
+  "sounds": [
+   "rf:moan"
+  ]
+ },
+ "door": {
+  "sounds": [
+   "rf:creak"
+  ]
+ },
+ "step": {
+  "sounds": [
+   "rf:heart"
+  ]
+ },
+ "vanish": {
+  "sounds": [
+   "rf:scream"
+  ]
+ },
+ "amb_wind": {
+  "sounds": [
+   "rf:wind"
+  ]
+ },
+ "amb_drone": {
+  "sounds": [
+   "rf:drone"
+  ]
+ },
+ "amb_cave": {
+  "sounds": [
+   "rf:static"
+  ]
+ },
+ "amb_deep": {
+  "sounds": [
+   "rf:heart"
+  ]
+ },
+ "amb_curse": {
+  "sounds": [
+   "rf:musicbox"
+  ]
+ },
+ "amb_wings": {
+  "sounds": [
+   "rf:creak"
+  ]
+ },
+ "amb_portal": {
+  "sounds": [
+   "rf:static"
+  ]
+ },
+ "amb_breath": {
+  "sounds": [
+   "rf:moan"
+  ]
+ },
+ "amb_chest": {
+  "sounds": [
+   "rf:creak"
+  ]
+ },
+ "amb_water": {
+  "sounds": [
+   "rf:drone"
+  ]
+ }
+}
