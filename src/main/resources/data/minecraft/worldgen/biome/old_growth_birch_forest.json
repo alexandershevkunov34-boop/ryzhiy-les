@@ -117,7 +117,9 @@
   ],
   [
    "rf:ground",
+   "rf:ground_edge",
    "rf:trees",
+   "rf:trees_edge",
    "rf:roses",
    "rf:grass",
    "minecraft:brown_mushroom_normal",

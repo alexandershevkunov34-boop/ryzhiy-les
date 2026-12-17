@@ -1,27 +1,48 @@
 {
  "enter": {
   "sounds": [
-   "rf:static"
+   "rf:rasp2"
   ]
  },
  "monster": {
   "sounds": [
-   "rf:rasp"
+   "rf:rasp",
+   "rf:rasp2"
   ]
  },
  "static": {
   "sounds": [
-   "rf:static"
+   "rf:rasp2",
+   "rf:rasp"
   ]
  },
  "wind": {
   "sounds": [
-   "rf:wind"
+   "rf:wind",
+   "rf:wind2"
   ]
  },
  "vanish": {
   "sounds": [
-   "rf:burst"
+   {
+    "name": "rf:gasp",
+    "volume": 0.3
+   }
+  ]
+ },
+ "rustle": {
+  "sounds": [
+   "rf:rustle"
+  ]
+ },
+ "crack": {
+  "sounds": [
+   "rf:crack"
+  ]
+ },
+ "hum": {
+  "sounds": [
+   "rf:hum"
   ]
  }
 }
