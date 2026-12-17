@@ -1,1 +1,1 @@
-{"required":true,"package":"rfcrt.mixin","compatibilityLevel":"JAVA_21","client":["FlipMixin","WindowMixin","MouseMixin","SoundMixin","PackMixin","PackRepositoryMixin","RainMixin"],"injectors":{"defaultRequire":1}}
+{"required":true,"package":"rfcrt.mixin","compatibilityLevel":"JAVA_21","client":["FlipMixin","WindowMixin","MouseMixin","SoundMixin","PackMixin","PackRepositoryMixin","RainMixin","FogMixin","GuiMixin","ButtonMixin","ScreenMixin"],"injectors":{"defaultRequire":1}}

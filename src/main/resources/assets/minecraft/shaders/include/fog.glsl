@@ -1,7 +1,7 @@
 #version 150
 
 vec4 linear_fog(vec4 inColor, float vertexDistance, float fogStart, float fogEnd, vec4 fogColor) {
-    bool haze = fogStart < 100000.0 && fogEnd > 128.0;
+    bool haze = fogStart < 100000.0 && fogEnd >= 127.5;
     float f;
     if (haze) {
         float t = clamp((vertexDistance - 6.0) / 122.0, 0.0, 1.0);
