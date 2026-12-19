@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_column", "textures": {"end": "rf:block/log_top", "side": "rf:block/log"}}

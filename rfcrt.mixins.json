@@ -1,0 +1,26 @@
+{
+ "required": true,
+ "package": "rfcrt.mixin",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "FlipMixin",
+  "WindowMixin",
+  "MouseMixin",
+  "SoundMixin",
+  "PackMixin",
+  "PackRepositoryMixin",
+  "RainMixin",
+  "FogMixin",
+  "GuiMixin",
+  "SpriteMixin",
+  "IconMixin",
+  "LayerMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ },
+ "mixins": [
+  "BiomeMixin",
+  "TabMixin"
+ ]
+}

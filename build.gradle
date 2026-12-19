@@ -1,5 +1,5 @@
 plugins { id 'fabric-loom' version '1.7.4' }
-version = '2.0.0'
+version = '2.1.0'
 base { archivesName = 'ryzhiy-les' }
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.1'
